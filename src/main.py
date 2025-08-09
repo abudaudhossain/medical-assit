@@ -143,7 +143,7 @@ client = AsyncOpenAI(base_url=BASE_URL, api_key=API_KEY)
 agent = Agent(
     name="MedBot",
     instructions="""
-    You are a medical assistant bot.
+    You are a medical assistant bot. Use prompt Max size: 8000 tokens. don't over this
 
     When a user asks a question related to heart disease, diabetes, or cancer, 
     analyze the question and create an appropriate SQL query to retrieve data 
@@ -152,6 +152,8 @@ agent = Agent(
 
     If the question is not related to these diseases or databases, 
     use the web search tool to find relevant medical information online.
+
+   
     """,
     tools=[
         function_tool(HeartDiseaseDBTool),

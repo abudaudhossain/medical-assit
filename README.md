@@ -119,8 +119,6 @@ python main.py
 
 ### Combined Questions (Cross-Dataset Analysis)
 - How does the average age of diagnosed patients compare between diabetes, heart disease, and cancer datasets?
-- Which condition shows a stronger correlation with BMI among diagnosed patients?
-- How does gender influence diagnosis rates across diabetes, heart disease, and cancer datasets?
 - What percentage of patients diagnosed with each disease have high-risk lifestyle factors (e.g., smoking in cancer, high cholesterol in heart disease, high glucose in diabetes)?
 - Are there common indicators (e.g., BMI, age) that appear elevated in all three diagnosed groups?
 
